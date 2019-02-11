@@ -36,7 +36,7 @@ Type ? to display a short help screen with the available commands.
 
 ![Menu](emulator-screen2.png)  
 
-Type B followed by either C or W to the start the Nascom BASIC implementation in ROM.
+Type B followed by either C or W to start the Nascom BASIC interpreter in ROM.
 
 ![Menu](emulator-screen3.png)  
 
